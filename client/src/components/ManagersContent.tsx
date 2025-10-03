@@ -123,6 +123,71 @@ export default function ManagersContent() {
           </div>
         </div>
       </div>
+
+      <div className="space-y-8 py-8">
+        <div className="text-center space-y-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground" data-testid="text-campaign-types-title">
+            Create Campaigns for Every Cause
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            From political races to community initiatives, Blueroot supports a wide range of campaign types.
+          </p>
+        </div>
+        
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {[
+            "Political Campaigns",
+            "Community Initiatives",
+            "Nonprofit Fundraising",
+            "Education Programs",
+            "Healthcare Causes",
+            "Environmental Projects",
+            "Social Justice",
+            "Emergency Relief"
+          ].map((type, index) => (
+            <Card key={index} className="p-4 text-center hover-elevate transition-all" data-testid={`card-campaign-type-${index}`}>
+              <p className="font-medium text-foreground">{type}</p>
+            </Card>
+          ))}
+        </div>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-8 items-center py-8">
+        <div className="space-y-4">
+          <h2 className="text-3xl font-bold text-foreground">
+            Tell Your Story, Your Way
+          </h2>
+          <p className="text-lg text-muted-foreground">
+            Customize your campaign website to reflect your unique voice and vision. With our intuitive tools, you can create a compelling narrative that resonates with donors and drives action.
+          </p>
+          <ul className="space-y-3">
+            {[
+              "Personalized branding and design",
+              "Rich media support for photos and videos",
+              "Custom donation forms and goals",
+              "Engaging storytelling templates"
+            ].map((item, index) => (
+              <li key={index} className="flex items-start gap-3">
+                <div className="mt-1 h-5 w-5 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                  <div className="h-2 w-2 rounded-full bg-white" />
+                </div>
+                <span className="text-foreground">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <Card className="p-8 bg-gradient-to-br from-primary/5 to-chart-2/5">
+          <div className="text-center space-y-4">
+            <div className="text-5xl font-bold font-mono text-primary" data-testid="text-millions-stat">
+              2.5M+
+            </div>
+            <p className="text-xl font-semibold text-foreground">Active Donors</p>
+            <p className="text-muted-foreground">
+              Join millions of donors who trust Blueroot to support the causes they care about.
+            </p>
+          </div>
+        </Card>
+      </div>
     </div>
   );
 }

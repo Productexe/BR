@@ -24,7 +24,6 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4 text-[hsl(214,88%,70%)]">Support</h3>
             <ul className="space-y-2">
               <li><a href="#faq" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-faq">FAQ</a></li>
-              <li><a href="#contact" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-contact">Contact Us</a></li>
             </ul>
           </div>
           <div>

@@ -1,7 +1,8 @@
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import { Clock, TrendingUp } from "lucide-react";
-import heroImage from "@assets/Screenshot_1-10-2025_152732__1759485729182.jpeg";
+import heroImage from "@assets/stock_images/happy_diverse_group__1c24cc85.jpg";
+import fundraisingIcon from "@assets/stock_images/fundraising_donation_5cff7103.jpg";
 
 export default function HeroSection() {
   return (
@@ -19,32 +20,40 @@ export default function HeroSection() {
             </div>
             
             <div className="flex flex-wrap gap-4">
-              <Card className="flex items-center gap-3 px-4 py-3 bg-chart-2/10 border-chart-2/20">
-                <Clock className="h-5 w-5 text-chart-2" />
-                <span className="font-semibold text-foreground">Create Campaign in &lt; 5 mins</span>
-              </Card>
-              <Card className="flex items-center gap-3 px-4 py-3 bg-primary/10 border-primary/20">
-                <TrendingUp className="h-5 w-5 text-primary" />
-                <span className="font-semibold text-foreground">Raise over $100,000</span>
-              </Card>
+              <Badge variant="secondary" className="px-4 py-3 text-base font-semibold bg-chart-2/15 hover:bg-chart-2/20 border-chart-2/30">
+                <Clock className="h-5 w-5 mr-2 text-chart-2" />
+                Campaign in &lt; 5 mins
+              </Badge>
+              <Badge variant="secondary" className="px-4 py-3 text-base font-semibold bg-primary/15 hover:bg-primary/20 border-primary/30">
+                <TrendingUp className="h-5 w-5 mr-2 text-primary" />
+                Raise $100k+
+              </Badge>
             </div>
             
             <div className="flex flex-wrap gap-4">
               <Button size="lg" variant="default" data-testid="button-start-campaign">
                 Start Your Campaign
               </Button>
-              <Button size="lg" variant="outline" data-testid="button-donate-now">
-                Donate Now
+              <Button size="lg" variant="outline" data-testid="button-explore-campaigns">
+                Explore Campaigns
               </Button>
             </div>
           </div>
-          <div className="relative">
+          <div className="relative space-y-4">
             <img 
               src={heroImage} 
               alt="Happy people celebrating fundraising success" 
               className="w-full h-auto rounded-lg shadow-xl"
-              data-testid="img-hero-illustration"
+              data-testid="img-hero-people"
             />
+            <div className="absolute -bottom-6 -left-6 bg-background/95 backdrop-blur-sm border rounded-lg p-3 shadow-lg">
+              <img 
+                src={fundraisingIcon} 
+                alt="Fundraising illustration" 
+                className="w-24 h-24 rounded-md"
+                data-testid="img-fundraising-icon"
+              />
+            </div>
           </div>
         </div>
       </div>

@@ -11,7 +11,6 @@ export default function Header() {
             <a href="#product" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-product">Product</a>
             <a href="#about" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-about">About</a>
             <a href="#resources" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-resources">Resources</a>
-            <a href="#contact" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-contact">Contact Us</a>
           </nav>
         </div>
         <div className="flex items-center gap-3">
