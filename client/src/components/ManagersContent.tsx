@@ -1,12 +1,11 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
-import { Phone, MessageSquare, BarChart3, Shield, Wallet } from "lucide-react";
-import dashboardImage from "@assets/generated_images/Campaign_dashboard_UI_mockup_1151b9b1.png";
+import { Phone, MessageSquare, Shield, Wallet } from "lucide-react";
 
 export default function ManagersContent() {
   return (
-    <div className="space-y-16 py-8">
+    <div className="space-y-16 py-8" id="product">
       <div className="grid md:grid-cols-2 gap-8">
         <Card className="hover-elevate transition-all" data-testid="card-voice-tool">
           <CardHeader>
@@ -79,7 +78,7 @@ export default function ManagersContent() {
 
           <Card className="p-6 space-y-4" data-testid="card-campaign-preview">
             <div className="space-y-2">
-              <h3 className="text-xl font-semibold text-foreground">Community Outreach Initiative</h3>
+              <h3 className="text-xl font-semibold text-foreground">Housing Initiative Fund</h3>
               <p className="text-sm text-muted-foreground">Campaign by Sarah Johnson</p>
             </div>
             <div className="space-y-2">
@@ -104,12 +103,6 @@ export default function ManagersContent() {
                 <p className="text-xs text-muted-foreground">Days Left</p>
               </div>
             </div>
-            <img 
-              src={dashboardImage} 
-              alt="Campaign dashboard showing analytics and metrics" 
-              className="w-full h-auto rounded-md mt-4"
-              data-testid="img-dashboard-preview"
-            />
           </Card>
         </div>
       </div>

@@ -1,9 +1,11 @@
 import { Button } from "@/components/ui/button";
-import heroImage from "@assets/generated_images/Fundraising_platform_hero_illustration_f5939d17.png";
+import { Card } from "@/components/ui/card";
+import { Clock, TrendingUp } from "lucide-react";
+import heroImage from "@assets/Screenshot_1-10-2025_152732__1759485729182.jpeg";
 
 export default function HeroSection() {
   return (
-    <section className="w-full py-20 md:py-24 bg-gradient-to-b from-card to-background">
+    <section className="w-full py-20 md:py-24 bg-gradient-to-b from-primary/5 to-background">
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
@@ -15,6 +17,18 @@ export default function HeroSection() {
                 Blueroot makes it easy for organizations to manage grassroots fundraising campaigns, with easy-to-use and safe tools.
               </p>
             </div>
+            
+            <div className="flex flex-wrap gap-4">
+              <Card className="flex items-center gap-3 px-4 py-3 bg-chart-2/10 border-chart-2/20">
+                <Clock className="h-5 w-5 text-chart-2" />
+                <span className="font-semibold text-foreground">Create Campaign in &lt; 5 mins</span>
+              </Card>
+              <Card className="flex items-center gap-3 px-4 py-3 bg-primary/10 border-primary/20">
+                <TrendingUp className="h-5 w-5 text-primary" />
+                <span className="font-semibold text-foreground">Raise over $100,000</span>
+              </Card>
+            </div>
+            
             <div className="flex flex-wrap gap-4">
               <Button size="lg" variant="default" data-testid="button-start-campaign">
                 Start Your Campaign
@@ -27,13 +41,10 @@ export default function HeroSection() {
           <div className="relative">
             <img 
               src={heroImage} 
-              alt="Fundraising platform illustration showing campaign creation and success metrics" 
-              className="w-full h-auto rounded-lg"
+              alt="Happy people celebrating fundraising success" 
+              className="w-full h-auto rounded-lg shadow-xl"
               data-testid="img-hero-illustration"
             />
-            <div className="absolute -bottom-4 -left-4 bg-primary text-primary-foreground px-6 py-3 rounded-md shadow-lg font-semibold" data-testid="badge-hero-stat">
-              &lt; 5mins to Create Campaign, raise over $100,000
-            </div>
           </div>
         </div>
       </div>

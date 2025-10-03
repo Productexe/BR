@@ -14,17 +14,17 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 0 0% 100%;
+  --background: 210 40% 99%;
 
-  --foreground: 214 60% 12%;
+  --foreground: 214 65% 15%;
 
-  --border: 214 15% 88%;
+  --border: 214 20% 85%;
 
-  --card: 210 40% 98%;
+  --card: 210 45% 97%;
 
-  --card-foreground: 214 60% 12%;
+  --card-foreground: 214 65% 15%;
 
-  --card-border: 214 20% 92%;
+  --card-border: 214 25% 90%;
 
   --sidebar: 214 25% 96%;
 

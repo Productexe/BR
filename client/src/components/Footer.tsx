@@ -17,14 +17,12 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4 text-[hsl(214,88%,70%)]">For Donors</h3>
             <ul className="space-y-2">
               <li><a href="#for-donors" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-donors">Browse Campaigns</a></li>
-              <li><a href="#campaigns" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-view-campaigns">View All Campaigns</a></li>
               <li><a href="#" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-how-donate">How to Donate</a></li>
             </ul>
           </div>
           <div>
             <h3 className="text-lg font-semibold mb-4 text-[hsl(214,88%,70%)]">Support</h3>
             <ul className="space-y-2">
-              <li><a href="#pricing" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-pricing">Pricing</a></li>
               <li><a href="#faq" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-faq">FAQ</a></li>
               <li><a href="#contact" className="hover-elevate px-2 py-1 rounded-md inline-block text-sm" data-testid="footer-link-contact">Contact Us</a></li>
             </ul>

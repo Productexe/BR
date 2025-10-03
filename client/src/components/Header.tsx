@@ -8,12 +8,10 @@ export default function Header() {
         <div className="flex items-center gap-8">
           <h1 className="text-2xl font-bold text-primary">Blueroot</h1>
           <nav className="hidden md:flex items-center gap-6">
-            <a href="#" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-home">Home</a>
-            <a href="#for-donors" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-donors">For Donors</a>
-            <a href="#campaigns" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-campaigns">View Campaigns</a>
-            <a href="#pricing" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-pricing">Pricing</a>
-            <a href="#faq" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-faq">FAQ</a>
-            <a href="#contact" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-contact">Contact</a>
+            <a href="#product" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-product">Product</a>
+            <a href="#about" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-about">About</a>
+            <a href="#resources" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-resources">Resources</a>
+            <a href="#contact" className="text-sm font-medium text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-contact">Contact Us</a>
           </nav>
         </div>
         <div className="flex items-center gap-3">

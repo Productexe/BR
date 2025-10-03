@@ -2,9 +2,9 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { CheckCircle2, ChevronDown } from "lucide-react";
+import { CheckCircle2, ChevronDown, Bell, ShieldCheck } from "lucide-react";
 import { useState } from "react";
-import evanHuntImage from "@assets/generated_images/Evan_Hunt_candidate_portrait_4acd1eaf.png";
+import evanHuntImage from "@assets/Screenshot_1-10-2025_152732__1759485729182.jpeg";
 
 export default function DonorsContent() {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -24,12 +24,16 @@ export default function DonorsContent() {
             <span className="text-foreground">Find Candidates and causes you align with.</span>
           </li>
           <li className="flex items-start gap-3">
-            <CheckCircle2 className="h-5 w-5 text-chart-2 flex-shrink-0 mt-0.5" />
-            <span className="text-foreground">Vetted Campaigns: All campaigns are vigorously vetted by Blueroot.</span>
+            <ShieldCheck className="h-5 w-5 text-chart-2 flex-shrink-0 mt-0.5" />
+            <span className="text-foreground">All candidates are vetted by Blueroot for your peace of mind.</span>
+          </li>
+          <li className="flex items-start gap-3">
+            <Bell className="h-5 w-5 text-chart-2 flex-shrink-0 mt-0.5" />
+            <span className="text-foreground">Get updates on how your donation is being used by the campaign manager.</span>
           </li>
         </ul>
-        <Button size="lg" variant="default" data-testid="button-find-campaign">
-          Find a Campaign
+        <Button size="lg" variant="default" data-testid="button-view-all-campaigns">
+          Click here to see all campaigns
         </Button>
       </div>
 

@@ -5,7 +5,6 @@ import TabSwitcher from "@/components/TabSwitcher";
 import ManagersContent from "@/components/ManagersContent";
 import DonorsContent from "@/components/DonorsContent";
 import AboutSection from "@/components/AboutSection";
-import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -25,7 +24,6 @@ export default function Home() {
           </div>
           
           <AboutSection />
-          <ContactSection />
         </div>
       </main>
       <Footer />
